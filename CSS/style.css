@@ -52,7 +52,7 @@ a {
     padding: 0 15px;
 }
 
-.col-8 {
+.col-7 {
     width: calc(8.33% * 7);
     padding: 0 15px;
 }
@@ -214,11 +214,7 @@ nav,
   BANNER SECTION
  ====================
  */
-.title-1 {
-  max-width: 467px;
-}
-
-.banner-section {
+ .banner-section {
     min-height: 654px;
 }
 
@@ -228,9 +224,11 @@ nav,
 }
 
 .banner-content {
-    padding-top: 111px;
+   align-items: center;
 }
-
+.title-1 {
+  max-width: 467px;
+}
 .banner-pera {
     max-width: 391.74px;
     font-size: 16px;
@@ -712,7 +710,7 @@ span:hover {
         display: block;
         position: absolute;
         top: 122.55px;
-        background: white;
+        background: #f4c1dc;
         left: 0;
         right: 0;
         padding: 150px 0;
@@ -757,7 +755,7 @@ span:hover {
 
     /* BANNER SECTION */
     .col-5,
-    .col-8 {
+    .col-7 {
         width: 100%;
     }
 
@@ -947,6 +945,9 @@ span:hover {
     flex-wrap: wrap;
     margin-top: 15px;
     margin-left: auto;
+}
+.title-1{
+    font-size: 30px;
 }
     .primary-btn {
         padding: 9px 14px 8px 15px;
